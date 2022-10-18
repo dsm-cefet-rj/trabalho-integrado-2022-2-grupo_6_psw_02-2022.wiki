@@ -35,3 +35,13 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 - Conectar usuários com diversas lojas, editoras e distribuidoras, a fim de fornecer as melhores condições de negócio para os usuários.
 - Fomentar a redução de geração de lixo e descarte de papel, com o incentivo à venda e troca de livros seminovos e usados.
 
+# Return on Investment (ROI)
+
+A geração de valor do software se dará através da retenção de pequenos valores em todas as compras e trocas realizadas através do Crônicas e Papel. A expectativa de retorno de investimento é de 2 anos, com custo de marketing inicial estimado em R$ 5000,00 e adicional de R$500,00 por trimestre e com o número de usuários triplicando a cada 3 meses até o trimestre 5 e duplicando nos trimestres 6, 7 e 8. Considerando também que existirão 20% do número de usuários de transações de venda, com valor médio de R$0,25 retidos e 5% do número de usuários de transações de troca com valor médio de R$0,08  conforme previsão abaixo:
+
+![Imagem da tabela ROI](url/image/roi.jpg "ROI image")]
+
+# Fluxo de caixa 
+
+Você pode conferir nosso fluxo de caixa [aqui](https://google.com "Link da planilha do fluxo de caixa").
+
