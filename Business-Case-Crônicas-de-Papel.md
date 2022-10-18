@@ -41,7 +41,9 @@ A geração de valor do software se dará através da retenção de pequenos val
 
 ![Imagem da tabela ROI](url/image/roi.jpg "ROI image")]
 
-# Fluxo de caixa 
+# Fluxo de Caixa 
 
 Você pode conferir nosso fluxo de caixa [aqui](https://google.com "Link da planilha do fluxo de caixa").
+
+# Alinhamento Estratégico
 
