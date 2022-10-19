@@ -47,3 +47,4 @@ Você pode conferir nosso fluxo de caixa [aqui](https://docs.google.com/spreadsh
 
 # Alinhamento Estratégico
 
+oi
