@@ -43,7 +43,7 @@ A geração de valor do software se dará através da retenção de pequenos val
 
 # Fluxo de Caixa 
 
-Você pode conferir nosso fluxo de caixa [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_6_psw_02-2022.wiki.git "Link da planilha do fluxo de caixa").
+Você pode conferir nosso fluxo de caixa [aqui](https://docs.google.com/spreadsheets/d/1tBmDTPri7a384eBQDDucHoXkSQDbnKAL/edit?usp=sharing&ouid=102985747116613082374&rtpof=true&sd=true "Link da planilha do fluxo de caixa").
 
 # Alinhamento Estratégico
 
