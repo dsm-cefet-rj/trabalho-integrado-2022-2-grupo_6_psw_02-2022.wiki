@@ -1,13 +1,14 @@
 # Sumário Executivo
 
 O constante avanço da tecnologia, o aumento exponencial de acesso aos meios digitais e as questões climáticas e de preservação ambiental cada vez mais importantes e impactantes na sociedade, é possível identificar uma redução gradativa das livrarias tradicionais, principalmente nos grandes centros urbanos. Amantes de livros físicos, e aqueles que não se acostumaram com a leitura digital, vêm perdendo opções para adquirir seus livros, assim como os já conhecidos negócios relacionados à venda de livros, vêm perdendo cada vez mais clientes, impossibilitando que suas lojas continuem abertas e lucrativas.
+
 Pensando nessas pessoas, o projeto Crônicas e Papel têm por objetivo conectar leitores e comerciantes de livros, proporcionando um ambiente favorável a troca de itens entre eles, seja através de compra direta em lojas, distribuidoras e editoras. Aliado às questões ambientais, o projeto também incentiva a venda e troca de itens semi-novos e usados entre leitores usuários, evitando assim a produção de lixo e desperdício de papel.
 
 Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Papel, presume a automatização da venda e troca de livros entre os usuários e a empresa por meio de uma página hospedada na web. Esse projeto de automatização exigirá uma implementação significativa de uma página totalmente programada para a linguagem web. Para esse fim, foi designada uma equipe de programadores para desenvolver e implementar todo o projeto, a fim de atingir as metas do projeto com segurança. 
 
 # Escopo do Projeto
 
-( 0 Meses de duração – Custo = $00.000,00))
+( 0 Meses de duração – Custo = $00.000,00)
 
 - Desenvolver o sistema de cadastro de usuários.
 - Desenvolver o sistema de cadastro de livros e autores.
@@ -39,7 +40,7 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 
 A geração de valor do software se dará através da retenção de pequenos valores em todas as compras e trocas realizadas através do Crônicas e Papel. A expectativa de retorno de investimento é de 2 anos, com custo de marketing inicial estimado em R$ 5000,00 e adicional de R$500,00 por trimestre e com o número de usuários triplicando a cada 3 meses até o trimestre 5 e duplicando nos trimestres 6, 7 e 8. Considerando também que existirão 20% do número de usuários de transações de venda, com valor médio de R$0,25 retidos e 5% do número de usuários de transações de troca com valor médio de R$0,08  conforme previsão abaixo:
 
-![Imagem da tabela ROI](url/image/roi.jpg "ROI image")]
+Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](link "Link da planilha ROI trimestral").
 
 # Fluxo de Caixa 
 
@@ -47,4 +48,3 @@ Você pode conferir nosso fluxo de caixa [aqui](https://docs.google.com/spreadsh
 
 # Alinhamento Estratégico
 
-oi
