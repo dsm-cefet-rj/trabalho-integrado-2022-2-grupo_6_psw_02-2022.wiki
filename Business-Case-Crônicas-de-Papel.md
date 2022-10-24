@@ -23,7 +23,7 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 - Realizar testes que confirmem o funcionamento da página.
 - Lançar campanhas de marketing para divulgação do software.
 
-# Outcomes
+# Resultados
 
 - Capacidade de conduzir transações simultâneas a nível nacional, proporcionando agora a empresa chegar ao consumidor também por meio do e-commerce.
 - Capacidade de realizar atendimentos com muito mais agilidade, em função ao atendimento presencial.
@@ -38,13 +38,43 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 
 # Return on Investment (ROI)
 
-A geração de valor do software se dará através da retenção de pequenos valores em todas as compras e trocas realizadas através do Crônicas e Papel. A expectativa de retorno de investimento é de 2 anos, com custo de marketing inicial estimado em R$ 5000,00 e adicional de R$500,00 por trimestre e com o número de usuários triplicando a cada 3 meses até o trimestre 5 e duplicando nos trimestres 6, 7 e 8. Considerando também que existirão 20% do número de usuários de transações de venda, com valor médio de R$0,25 retidos e 5% do número de usuários de transações de troca com valor médio de R$0,08  conforme previsão abaixo:
+A geração de valor do software se dará através da retenção de pequenos valores em todas as compras e trocas realizadas através do Crônicas e Papel. A expectativa de retorno de investimento é de 2 anos, com custo de marketing inicial estimado em R$5000,00 e adicional de R$500,00 por trimestre e com o número de usuários triplicando a cada 3 meses até o trimestre 5 e duplicando nos trimestres 6, 7 e 8. Considerando também que existirão 20% do número de usuários de transações de venda, com valor médio de R$0,25 retidos e 5% do número de usuários de transações de troca com valor médio de R$0,08  conforme previsão abaixo:
 
 Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](https://docs.google.com/spreadsheets/d/18UFZylWPi62_AWJiqOqUIV83L0SHMFeU/edit?usp=sharing&ouid=108581287955885360735&rtpof=true&sd=true "Link da planilha ROI trimestral").
 
 # Fluxo de Caixa 
 
-Você pode conferir nosso fluxo de caixa [aqui](https://docs.google.com/spreadsheets/d/1tBmDTPri7a384eBQDDucHoXkSQDbnKAL/edit?usp=sharing&ouid=102985747116613082374&rtpof=true&sd=true "Link da planilha do fluxo de caixa").
+Você pode conferir nossa projeção para o fluxo de caixa [aqui](https://docs.google.com/spreadsheets/d/1tBmDTPri7a384eBQDDucHoXkSQDbnKAL/edit?usp=sharing&ouid=102985747116613082374&rtpof=true&sd=true "Link da planilha do fluxo de caixa").
 
-# Alinhamento Estratégico
+## Período de Retorno
+
+21 Meses.
+
+# Índice de custo/benefício
+
+O índice de custo/benefício encontrado foi de 1,9245. Foi utilizado O Valor Presente das receitas e despesas estimadas em um tempo de 2 anos para realizar o cálculo.
+
+# Benefícios
+
+- Impacto social através da associação com a sustentabilidade.
+- Identificação/conexão com o cliente.
+- Agilidade do serviço.
+- Fidelizar clientes que não se identificam com as empresas disponíveis no mercado.
+- Diversidade de produtos.
+
+# Riscos
+
+- Ameaça de produtos substitutos - Mercado
+    - O mercado de livraria encontra-se com uma diversidade enorme de opções que o  cliente pode escolher entre, desse modo um perigo grande para o negócio é o consumidor  buscar por produtos substitutos.
+- Rivalidade entre os concorrentes - Mercado
+    - A competitividade no ramo de mercados de livraria é muito grande, pelo fato de  existirem muitos empreendimentos desse tipo, logo há muitos concorrentes, e por isso, a  rivalidade entre os concorrentes é um fator a ser analisado com bastante atenção.
+- Mercado saturado - Mercado
+    - Apesar de haver vários empreendimentos e muita competição nesse cenário, não há nenhuma oportunidade que desperte no cliente um sentimento de identificação com a marca, podendo ser trabalhado essa questão em alinhamento com a sustentabilidade ofertada pelo serviço.
+- Ser nova nesse mercado - Mercado
+    - Ser nova em um mercado com diversas competições não é fácil, então fazer a utilização de marketing digital para propagação da empresa no consciente do  público-alvo é essencial para a perpetuação da marca.
+- Não possuir uma base de clientes consolidados - Clientes
+    - Um dos grandes pontos para começar um negócio é a aquisição de clientes, então para isso foi destinado dentro do orçamento uma parcela referente ao marketing da empresa.
+- Não possuir uma infraestrutura estabilizada - Recursos
+    - Como um dos principais questões do projeto é construir uma infraestrutura que consiga sustentar as transações necessárias para o projeto gerar um retorno, é necessário que ela acompanhe o crescimento, no início isso não será uma problemática mas a tendência é de piorar, então deve ser feito um acompanhamento próximo do andamento do projeto para que ele em todos seus pontos consiga sustentar as necessidades dos clientes.
+
 
