@@ -40,7 +40,7 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 
 A geração de valor do software se dará através da retenção de pequenos valores em todas as compras e trocas realizadas através do Crônicas e Papel. A expectativa de retorno de investimento é de 2 anos, com custo de marketing inicial estimado em R$ 5000,00 e adicional de R$500,00 por trimestre e com o número de usuários triplicando a cada 3 meses até o trimestre 5 e duplicando nos trimestres 6, 7 e 8. Considerando também que existirão 20% do número de usuários de transações de venda, com valor médio de R$0,25 retidos e 5% do número de usuários de transações de troca com valor médio de R$0,08  conforme previsão abaixo:
 
-Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](link "Link da planilha ROI trimestral").
+Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](https://docs.google.com/spreadsheets/d/18UFZylWPi62_AWJiqOqUIV83L0SHMFeU/edit?usp=sharing&ouid=108581287955885360735&rtpof=true&sd=true "Link da planilha ROI trimestral").
 
 # Fluxo de Caixa 
 
