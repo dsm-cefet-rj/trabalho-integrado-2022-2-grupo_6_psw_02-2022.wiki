@@ -8,7 +8,7 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 
 # Escopo do Projeto
 
-(0 Meses de duração – Custo = $00.000,00)
+(6 Meses de duração – Custo = R$ 123.290,32)
 
 - Desenvolver o sistema de cadastro de usuários.
 - Desenvolver o sistema de cadastro de livros e autores.
