@@ -16,7 +16,7 @@ Utilizamos algumas ferramentas de trabalho ja testadas e aprovadas pelo mercado,
 
 ## Supervisor de qualidade
 
-O projeto está sob a supervisão do professor Diogo Mendonça, especialista em gerência de projetos certificado pelo PMI.
+O projeto está sobe a consultoria do professor Diogo Mendonça, especialista em gerência de projetos certificado pelo PMI.
 
 ## Etapa de testes
 
