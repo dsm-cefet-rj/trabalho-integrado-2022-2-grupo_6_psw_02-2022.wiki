@@ -6,4 +6,4 @@ Você pode conferir nossa planilha de planejamento das comunicações [aqui](htt
 
 # Riscos
 
-Você pode conferir nossa planilha de planejamento qualitativo dos riscos [aqui](https://drive.google.com/file/d/1Z8ZUci1wsIiWhqzjXx6tPaTdkNre9qmD/view?usp=share_link "Foto do plano da análise qualitativa dos riscos").
+Você pode conferir nossa planilha de planejamento qualitativo dos riscos [aqui](https://docs.google.com/document/d/1Mv7Jf7xTMQKtYXJZUI7qs5ClDBnCMxQpGalwfi3Of2o/edit "Foto do plano da análise qualitativa dos riscos").
