@@ -2,7 +2,7 @@
 
 ## Padronização do código e de entregas
 
-Para assegurar a qualidade do produto, o projeto seguirá padrões de boas práticas de programação, como: comentários, indentação, nomenclatura autoexplicativa de variáveis, etc. Facilitando a manutenção do código, a compreensão e reduzindo as chances de ocorrência de erro.
+Para assegurar a qualidade do produto, o projeto usará a ferramenta ESLint para a verificação estática do código a fim de reduzir as ocorrências de erros com variáveis, erros ortográficos, e etc.
 Durante o desenvolvimento do projeto, as entregas serão em etapas e essas etapas serão divididas em tarefas menores sempre que possivel. 
 
 ## Utilização de ferramentas de trabalho
