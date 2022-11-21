@@ -23,6 +23,32 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 - Realizar testes que confirmem o funcionamento da página.
 - Lançar campanhas de marketing para divulgação do software.
 
+# Stakeholders
+
+- Editoras
+- Leitores
+- Desenvolvedores
+- Livrarias
+- Concorrentes
+
+# Cronograma de Marcos
+
+Você pode conferir nosso cronograma de marcos [aqui](https://drive.google.com/file/d/15Vtg5WOYBGObKTdbBetDpi61VQAETbkt/view?usp=share_link "Link do cronograma de marcos em PNG")
+
+
+# Critérios de Aceitação e Término do Projeto
+
+## Critérios de aceitação
+- Criação de Todas as Telas Propostas.
+- CRUD de Usuarios
+- CRUD de Livros
+- CRUD de Autor
+
+## Critérios de Término
+- Entrega Front-End.
+- Entrega Back-End.
+- Entrega de um Site Funcional.
+
 # Resultados
 
 - Capacidade de conduzir transações simultâneas a nível nacional, proporcionando agora a empresa chegar ao consumidor também por meio do e-commerce.
@@ -42,7 +68,7 @@ A geração de valor do software se dará através da retenção de pequenos val
 
 Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](https://docs.google.com/spreadsheets/d/18UFZylWPi62_AWJiqOqUIV83L0SHMFeU/edit?usp=sharing&ouid=108581287955885360735&rtpof=true&sd=true "Link da planilha ROI trimestral").
 
-# Fluxo de Caixa 
+# Fluxo de Caixa
 
 Você pode conferir nossa projeção para o fluxo de caixa [aqui](https://docs.google.com/spreadsheets/d/1tBmDTPri7a384eBQDDucHoXkSQDbnKAL/edit?usp=sharing&ouid=102985747116613082374&rtpof=true&sd=true "Link da planilha do fluxo de caixa").
 
@@ -76,5 +102,19 @@ O índice de custo/benefício encontrado foi de 1,9245. Foi utilizado O Valor Pr
     - Um dos grandes pontos para começar um negócio é a aquisição de clientes, então para isso foi destinado dentro do orçamento uma parcela referente ao marketing da empresa.
 - Não possuir uma infraestrutura estabilizada - Recursos
     - Como um dos principais questões do projeto é construir uma infraestrutura que consiga sustentar as transações necessárias para o projeto gerar um retorno, é necessário que ela acompanhe o crescimento, no início isso não será uma problemática mas a tendência é de piorar, então deve ser feito um acompanhamento próximo do andamento do projeto para que ele em todos seus pontos consiga sustentar as necessidades dos clientes.
+
+# Recursos Disponíveis
+- Equipe de Desenvolvimento.
+- Equipe de Gerência.
+- Computador Pessoal.
+- Repositório de Códigos e Arquivos (Git Hub).
+- Acesso a Internet.
+- Tecnologias utilizadas.
+- HTML.
+- CSS e Bootstrap.
+- Javascript.
+- React.
+- Node.js.
+- MongoDB.
 
 

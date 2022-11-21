@@ -4,7 +4,7 @@ Você pode conferir nosso cronograma [aqui](https://drive.google.com/file/d/1_GD
 
 # EAP
 
-Você pode conferir nosso EAP [aqui](https://drive.google.com/file/d/1_TJ3j8OcetLxKTotO3hWa_v4i4k0BJVb/view?usp=sharing "Link do EAP")
+Você pode conferir nosso EAP [aqui](https://drive.google.com/file/d/1EcuCAG5xr9bOJqje81cL9YuLgVm20pNz/view?usp=share_link "Link do EAP")
 
 
 
