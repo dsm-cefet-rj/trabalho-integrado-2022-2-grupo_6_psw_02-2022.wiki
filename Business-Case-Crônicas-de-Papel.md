@@ -65,14 +65,12 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 
 A geração de valor do software se dará através da retenção de pequenos valores em todas as compras e trocas realizadas através do Crônicas e Papel. A expectativa de retorno de investimento é de 2 anos, com custo de marketing inicial estimado em R$5000,00 e adicional de R$500,00 por trimestre e com o número de usuários triplicando a cada 3 meses até o trimestre 5 e duplicando nos trimestres 6, 7 e 8. Considerando também que existirão 20% do número de usuários de transações de venda, com valor médio de R$0,25 retidos e 5% do número de usuários de transações de troca com valor médio de R$0,08  conforme previsão abaixo:
 
-Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](https://docs.google.com/spreadsheets/d/18UFZylWPi62_AWJiqOqUIV83L0SHMFeU/edit?usp=sharing&ouid=108581287955885360735&rtpof=true&sd=true "Link da planilha ROI trimestral").
-
 [Suposição de ROI .xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_6_psw_02-2022/files/10200965/Suposicao.de.ROI.xlsx)
 
 
 # Fluxo de Caixa
 
-Você pode conferir nossa projeção para o fluxo de caixa [aqui](https://docs.google.com/spreadsheets/d/1tBmDTPri7a384eBQDDucHoXkSQDbnKAL/edit?usp=sharing&ouid=102985747116613082374&rtpof=true&sd=true "Link da planilha do fluxo de caixa").
+[GPTI_Fluxo_de_Caixa_Cronicas_Papel.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_6_psw_02-2022/files/10200984/GPTI_Fluxo_de_Caixa_Cronicas_Papel.xlsx)
 
 ## Período de Retorno
 
