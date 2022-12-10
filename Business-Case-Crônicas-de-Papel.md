@@ -33,8 +33,7 @@ Ao longo dos próximos 6 meses, o plano de negócios da empresa Crônicas de Pap
 
 # Cronograma de Marcos
 
-Você pode conferir nosso cronograma de marcos [aqui](https://drive.google.com/file/d/15Vtg5WOYBGObKTdbBetDpi61VQAETbkt/view?usp=share_link "Link do cronograma de marcos em PNG")
-
+![Cronograma de marcos GPTI 2022 2](https://user-images.githubusercontent.com/95597202/206875336-30fd6542-534c-40fc-abf6-364ed1c9fbe1.png)
 
 # Critérios de Aceitação e Término do Projeto
 
