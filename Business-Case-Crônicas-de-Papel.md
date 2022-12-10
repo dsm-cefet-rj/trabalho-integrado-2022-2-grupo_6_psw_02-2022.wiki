@@ -67,6 +67,9 @@ A geração de valor do software se dará através da retenção de pequenos val
 
 Você pode conferir nossa tabela de projeção para o ROI trimestral [aqui](https://docs.google.com/spreadsheets/d/18UFZylWPi62_AWJiqOqUIV83L0SHMFeU/edit?usp=sharing&ouid=108581287955885360735&rtpof=true&sd=true "Link da planilha ROI trimestral").
 
+[Suposição de ROI .xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_6_psw_02-2022/files/10200965/Suposicao.de.ROI.xlsx)
+
+
 # Fluxo de Caixa
 
 Você pode conferir nossa projeção para o fluxo de caixa [aqui](https://docs.google.com/spreadsheets/d/1tBmDTPri7a384eBQDDucHoXkSQDbnKAL/edit?usp=sharing&ouid=102985747116613082374&rtpof=true&sd=true "Link da planilha do fluxo de caixa").
