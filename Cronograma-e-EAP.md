@@ -6,7 +6,8 @@ Cronograma em PDF
 
 # EAP
 
-Você pode conferir nosso EAP [aqui](https://drive.google.com/file/d/1EcuCAG5xr9bOJqje81cL9YuLgVm20pNz/view?usp=share_link "Link do EAP")
+![image](https://user-images.githubusercontent.com/95597202/207151533-b810a1c5-6008-4706-a30f-46b1b34f1b3d.png)
+
 
 
 
