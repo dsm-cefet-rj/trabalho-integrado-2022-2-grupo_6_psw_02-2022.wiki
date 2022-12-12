@@ -1,6 +1,8 @@
 # Cronograma
 
-Você pode conferir nosso cronograma [aqui](https://drive.google.com/file/d/1_GDo09THMXC_LjIQVOUGddHbMTwZhZFJ/view?usp=share_link "Link do cronograma em PDF")
+Cronograma em PDF
+
+[Cronograma - Crônicas de Papel.pdf](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_6_psw_02-2022/files/10211502/Cronograma.-.Cronicas.de.Papel.pdf)
 
 # EAP
 
