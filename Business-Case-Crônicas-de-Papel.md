@@ -74,11 +74,11 @@ A geração de valor do software se dará através da retenção de pequenos val
 
 ## Período de Retorno
 
-21 Meses.
+Muitos Meses. Com base nas nossas planilhas avaliamos o negócio por 2 anos e mesmo assim ele ainda não havia produzido lucro.
 
 # Índice de custo/benefício
 
-O índice de custo/benefício encontrado foi de 1,9245. Foi utilizado O Valor Presente das receitas e despesas estimadas em um tempo de 2 anos para realizar o cálculo.
+O índice de custo/benefício encontrado foi de 0,213. Foi utilizado o valor presente das receitas e despesas estimadas em um tempo de 2 anos para realizar o cálculo.
 
 # Benefícios
 
