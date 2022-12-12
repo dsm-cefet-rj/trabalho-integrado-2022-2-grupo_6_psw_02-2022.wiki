@@ -6,7 +6,8 @@ Cronograma em PDF
 
 # EAP
 
-![image](https://user-images.githubusercontent.com/95597202/207151533-b810a1c5-6008-4706-a30f-46b1b34f1b3d.png)
+![EAP](https://user-images.githubusercontent.com/95597202/207151685-7889840d-788f-4a7e-a0aa-2551a3adb940.jpeg)
+
 
 
 
